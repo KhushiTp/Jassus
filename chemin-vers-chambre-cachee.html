@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Khushi Thapa" />
+    <title>LA chambre cachée</title>
+    <link rel="stylesheet" href="./src/css/styles-chemin-vers-chambre-cachee.css">
+</head>
+<body>      
+  <!-- La case à cocher invisible qui contrôle l'apparition de l'énigme -->
+    <input type="checkbox" id="objet-clique" class="cache">
+    
+    <!--les fenêtres qui apparaissent-->
+    <label for="objet-clique" class="zone-secrete" title="Inspecter le chemain"></label>
+
+    <!--texte en haaut d'écran-->
+    <div class="arriere-plan-texte">
+      <h1>JASSUS</h1>
+      <p>
+        Après avoir entrer <strong>un autre</strong> porte cachée, tu te trouves devant un chemin.
+      </p>
+    </div>
+
+    <!-- arriereplan -->
+    <div id="arriere-plan5"></div>
+
+    <!--texte en haut d'écran-->
+    <div class="continue-chemain">
+      <h1>Le chemin</h1>
+      <p>Tu continues-tu le chemin?</p>
+      <a href="./chambre-cachee.html" class="btn">OUI</a>
+      <a href="./chambre-cachee.html" class="btn">OUI</a>
+    </div>
+</body>
+</html>

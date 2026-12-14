@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Khushi Thapa" />
+    <title>Vers le sous-sol</title>
+    <link rel="stylesheet" href="./src/css/styles-porte-sous-sol.css" />
+  </head>
+  <body>
+    
+    <!-- La case à cocher invisible qui contrôle l'apparition de l'énigme -->
+    <input type="checkbox" id="torche" class="cache" />
+
+    <!--la fenêtre-->
+    <label
+      for="torche"
+      class="zone-secrete"
+      title="Inspecter la torche"
+    ></label>
+
+    <!-- arriere plan -->
+    <div id="arriere-plan3"></div>
+
+    <!-- texte haut d'ecran -->
+    <div class="arriere-plan-texte">
+      <h1>OH, NON!</h1>
+      <p>
+        Vous venez de trouver l'entrée vers un espace bizarre, mais oh non, il y
+        a une autre etape de vérification.
+      </p>
+    </div>
+
+    <!--texte zone cliquable-->
+    <div class="torche-murale-enigme">
+      <h2>L'énigme</h2>
+      <p>Trouve l'énigme et choisis la bonne réponse.</p>
+      <a href="./erreur.html" class="btn">11</a>
+      <a href="./sous-sol.html" class="btn">2</a>
+      <a href="erreur.html" class="btn">22</a>
+      <br />
+      <label for="torche" class="btn-fermer">✘</label>
+    </div>
+
+        <!--texte enigme-->
+    <p class="enigme">1+1=11?</p>
+  </body>
+</html>

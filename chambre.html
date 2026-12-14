@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Khushi Thapa" />
+    <title>LA chambre</title>
+    <link rel="stylesheet" href="./src/css/styles-chambre.css" />
+  </head>
+
+  <body>
+    <!-- La case à cocher invisible qui contrôle l'apparition de l'énigme -->
+    <input type="checkbox" id="objet-clique1" class="cache" />
+    <input type="checkbox" id="objet-clique2" class="cache" />
+    <input type="checkbox" id="objet-clique3" class="cache" />
+    <input type="checkbox" id="objet-clique4" class="cache" />
+
+    <!--les fenêtres qui apparaissent-->
+    <label
+      for="objet-clique1"
+      class="zone-secrete1"
+      title="Inspecter de portrait"
+    ></label>
+    <label
+      for="objet-clique2"
+      class="zone-secrete2"
+      title="Inspecter de chaise"
+    ></label>
+    <label
+      for="objet-clique3"
+      class="zone-secrete3"
+      title="Inspecter de ecran"
+    ></label>
+    <label
+      for="objet-clique4"
+      class="zone-secrete4"
+      title="Inspecter de lit"
+    ></label>
+
+    <!-- arriere plan-->
+    <div id="arriere-plan2"></div>
+
+    <!--texte zone cliquable-->
+    <div class="arriere-plan-texte">
+      <h1>Destination: Chambre</h1>
+      <p>Tu cherches autour de la chambre et vois des choses anormales.</p>
+    </div>
+
+    <!-- Fenêtre 1 : porte -->
+    <div class="boite-enigme-portrait">
+      <h2>DANS LE PORTRAIT</h2>
+      <p>Le premier mot de le mot de passe est <strong>porte</strong></p>
+      <label for="objet-clique1" class="btn-fermer"
+        >✘ Chercher pour plus d'énigmes</label
+      >
+    </div>
+
+    <!-- Fenêtre 2 : - -->
+    <div class="boite-enigme-chaise">
+      <h2>CHAISE</h2>
+      <p>Le mot de passe a un <strong>-</strong> entre les mots</p>
+      <label for="objet-clique2" class="btn-fermer"
+        >✘ Chercher pour plus d'énigmes</label
+      >
+    </div>
+
+    <!-- Fenêtre 3 : sous -->
+    <div class="boite-enigme-ecran">
+      <h2>ÉCRAN</h2>
+      <p>Le deuxieme mot de le mot de passe est un <strong>sous</strong></p>
+      <label for="objet-clique3" class="btn-fermer"
+        >✘ Chercher pour plus d'énigmes</label
+      >
+    </div>
+
+    <!-- Fenêtre 3 : sol -->
+    <div class="boite-enigme-lit">
+      <h2>LIT</h2>
+      <p>Le troisieme mot de le mot de passe est un <strong>sol</strong></p>
+      <label for="objet-clique4" class="btn-fermer"
+        >✘ Chercher pour plus d'énigmes</label
+      >
+    </div>
+  </body>
+</html>

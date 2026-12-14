@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Khushi Thapa" />
+    <title>LA chambre cachée</title>
+    <link rel="stylesheet" href="./src/css/styles-chambre-cachee.css" />
+  </head>
+
+  <body>
+    <!-- La case à cocher invisible qui contrôle l'apparition de l'énigme -->
+    <input type="checkbox" id="objet-clique1" class="cache" />
+    <input type="checkbox" id="objet-clique2" class="cache" />
+
+    <!--les fenêtres qui apparaissent-->
+    <label
+      for="objet-clique1"
+      class="zone-secrete1"
+      title="Inspecter la boite"
+    ></label>
+    <label
+      for="objet-clique2"
+      class="zone-secrete2"
+      title="Inspecter de chaise"
+    ></label>
+
+    <!--texte en haaut d'écran-->
+    <div class="arriere-plan-texte">
+      <h1>Sain et sauf</h1>
+      <p>
+        T'es tombée dans une piège au sol, mais tu as étrangement réussi à
+        atterrir dans la chambre où se trouve le jeune disparu.
+      </p>
+    </div>
+
+    <!-- arriereplan -->
+    <div id="arriere-plan6"></div>
+
+    <!--texte zone cliquable-->
+    <div class="serrure">
+      <h1>La serrure</h1>
+      <p>T'as trouvé l'énigme?</p>
+      <div>
+        <a href="./erreur2.html" class="btn">60</a>
+        <a href="./dehors.html" class="btn">30</a>
+        <a href="erreur2.html" class="btn">22</a>
+      </div>
+      <br />
+      <label for="objet-clique1" class="btn-fermer">✘</label>
+    </div>
+
+    <!--texte zone cliquable-->
+    <div class="cle">
+      <h1>LA clé</h1>
+      <p>resous la probleme:</p>
+      <p>9*6+6-30</p>
+      <label for="objet-clique2" class="btn-fermer">✘</label>
+    </div>
+  </body>
+</html>
